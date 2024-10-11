@@ -35,7 +35,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 |--|--|
 | 1. O Cliente insere uma nota de papel-moeda. | |
 | | 2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes. |
-| | 3. O Sistema valida a nota de papel-moeda inserida. |
+| | 3. O Sistema valida a nota de papel-moeda inserida (Verifica se a nota é igual a 2, 5, 10, 20, 50 ou 100). |
 | | 4. O Sistema adiciona o valor ao saldo disponível. |
 | | 5. O Sistema informa que a nota de papel-moeda foi aceita. |
 | | 6. O sistema informa o saldo atual. Caso de Uso é encerrado. |
@@ -95,7 +95,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 | 1. O Cliente solicita devolução do saldo restante como troco. | |
 | | 2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda. |
 | | 3. O Sistema zera o valor do saldo. |
-| | 3. O sistema informa o saldo atual. Caso de Uso é encerrado. |
+| | 4. O sistema informa o saldo zerado. Caso de Uso é encerrado. |
 
 # 2 Projeto Orientado a Objetos
 
